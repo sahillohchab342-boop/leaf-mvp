@@ -1,0 +1,1 @@
+You can convert leaf-logo.svg to PNGs (192x192, 512x512, favicon sizes) using any image tool.
